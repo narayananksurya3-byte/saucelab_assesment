@@ -1,0 +1,24 @@
+{
+  "name": "saucedemo-bdd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BDD automation framework for saucedemo.com (Playwright + Cucumber)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "cucumber-js",
+    "audit": "npm audit",
+    "test:smoke": "cucumber-js --tags \"@smoke\"",
+    "test:e2e": "cucumber-js --tags \"@e2e\"",
+    "test:negative": "cucumber-js --tags \"@negative\"",
+    "test:login": "cucumber-js features/login.feature",
+    "test:purchase": "cucumber-js features/purchase.feature",
+    "db:check": "node scripts/dbCheck.js"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.48.0",
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.11.0",
+    "winston": "^3.14.0"
+  }
+}

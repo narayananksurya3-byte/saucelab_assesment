@@ -1,0 +1,8 @@
+{
+  "customer": {
+    "firstName": "Ada",
+    "lastName": "Lovelace",
+    "postalCode": "600001"
+  },
+  "confirmationMessage": "Thank you for your order!"
+}
